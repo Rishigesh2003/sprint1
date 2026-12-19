@@ -1,4 +1,5 @@
 .venv/
+.env
 tasks.txt
 contacts.json
 watchlist.json
