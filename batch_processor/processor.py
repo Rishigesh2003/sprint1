@@ -128,7 +128,7 @@ def main():
     parts = []
     for name, number in category1.items():
         parts.append(f"{name} {number}")
-    print("By category: ", ", ".join(parts))
+    print("By category:", ", ".join(parts))
 
     urgency1 = count_by(results, "urgency")
     parts2 = []
